@@ -1,0 +1,39 @@
+@import url("navbar.css");
+@import url("servicio.css");
+@import url("footer.css");
+
+:root {
+    --brand: #031926;
+    --secundarycolor: #468183;
+    --brand-3: #79ACA2;
+    --black: #1e293b;
+    --white: #f5f7fa;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--black);
+    background-color: var(--white);
+}
+
+img {
+    max-width: 100%;
+}
+
+h2{
+    color: var(--brand);
+    margin-top: 0;
+}
+
+h3{   color: var(--brand);
+    margin-top: 0;}
+
+  
+
+
