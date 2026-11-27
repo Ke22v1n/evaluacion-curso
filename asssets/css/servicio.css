@@ -1,4 +1,4 @@
-.services {
+.servicios {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
@@ -6,7 +6,7 @@
     margin: 0 auto;
 }
 
-.services .col {
+.servicios .col {
     flex: 1 1 280px;
     padding: 20px;
     text-align: center;
@@ -15,14 +15,14 @@
     border-radius: 10px;
 }
 
-.services .col p {
+.servicios .col p {
     margin-bottom: 0;
 }
-.services .col:hover{
+.servicios .col:hover{
     scale: calc(0.9);
 }
 
-.services i {
+.servicios i {
     font-size: 34px;}
 
 .title {
@@ -43,13 +43,13 @@
     padding: 30px;
 }
 
-.img-responsive {
+.img-kev {
     display: block;
     width: 100%;
     border-radius: 12px;
 }
 
-.img-responsive:hover{
+.img-kev:hover {
     scale: calc(0.9);
 }
 
