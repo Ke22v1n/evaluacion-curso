@@ -1,17 +1,16 @@
 @import url("navbar.css");
 @import url("servicio.css");
 @import url("footer.css");
+@import url("rutas.css");
+@import url("contacto.css");
+@import url("responsive.css");
 
-:root {
+ :root {
     --brand: #031926;
     --secundarycolor: #468183;
     --brand-3: #79ACA2;
     --black: #1e293b;
     --white: #f5f7fa;
-}
-
-* {
-    box-sizing: border-box;
 }
 
 body {

@@ -1,0 +1,45 @@
+
+.rutas,
+.planes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.ruta,
+.plan {
+    flex: 1 1 280px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-top: 4px solid var(--brand-3);
+    border-radius: 10px;
+}
+
+.ruta img {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.ruta h3,
+.plan h3 {
+    color: var(--brand);
+    margin-top: 0;
+}
+
+.ruta p,
+.plan p {
+    margin-bottom: 15px;
+}
+
+.plan i {
+    display: block;
+    text-align: center;
+    font-size: 32px;
+    color: var(--secundarycolor);
+    margin-bottom: 10px;
+}

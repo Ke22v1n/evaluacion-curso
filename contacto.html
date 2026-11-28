@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Destinos claros</title>
+    <link rel="stylesheet" href="asssets/css/main.css">
+    <link rel="stylesheet" href="asssets/fontawesome-free-7.3.1-web/css/all.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" target="_self" class="navbar-Brand">
+            <img src="asssets/images/Gemini_Generated_Image_vtgbkivtgbkivtgb.jfif" alt="Logo">
+        </a>
+        <a href="index.html" target="_self" class="nav-title">Destinos claros</a>
+        <ul>
+            <li><a href="index.html" class="nav-link" target="_self">Inicio</a></li>
+            <li><a href="descubrir.html" class="nav-link" target="_self">Descubrir</a></li>
+            <li><a href="rutasplanes.html" class="nav-link" target="_self">Rutas y Planes</a></li>
+            <li><a href="herramientas.html" class="nav-link" target="_self">Herramientas de viaje</a></li>
+            <li><a href="contacto.html" class="nav-link" target="_self">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section class="contacto-title">
+        <h1>Contáctanos</h1>
+        <p>Creemos en tu próximo viaje, cuéntanos tu idea y la hacemos realidad.</p>
+    </section>
+
+    <section class="contacto-container">
+        <div class="col">
+            <h2>Sedes</h2>
+            <ul>
+                <li><i class="fa-solid fa-location-crosshairs"></i>Caracas</li>
+                <li><i class="fa-solid fa-mobile"></i>+58 412 123 4567</li>
+                <li><i class="fa-solid fa-location-crosshairs"></i>Maracay</li>
+                <li><i class="fa-solid fa-mobile"></i>+58 424 123 4567</li>
+                <li><i class="fa-regular fa-envelope"></i>info@destinosclaros.com</li>
+            </ul>
+        </div>
+        <div class="col">
+            <form name="form" action="#" method="post">
+                <label for="nombre">nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="escribe tu nombre aqui" required>
+
+                <label for="apellido">apellido</label>
+                <input type="text" id="apellido" name="apellido" placeholder="escribe tu apellido aqui" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="escribe tu email" required>
+
+                <label for="ciudad">ciudad</label>
+                <select name="ciudad" id="ciudad">
+                    <option value="Maracay">Maracay</option>
+                    <option value="Maracaibo">Maracaibo</option>
+                    <option value="Cagua">Cagua</option>
+                    <option value="Puerto Cabello">Puerto Cabello</option>
+                    <option value="Caracas">Caracas</option>
+                    <option value="Valencia">Valencia</option>
+                </select>
+
+                <label for="mensaje">mensaje</label>
+                <textarea name="mensaje" id="mensaje" rows="10" cols="50"></textarea>
+                <input type="submit" value="conversemos">
+            </form>
+        </div>
+    </section>
+
+    <section class="maps">
+        <iframe src="https://www.google.com/maps?q=Caracas,%20Venezuela&output=embed" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </section>
+
+    <footer class="piedepagina">
+        <section class="inf">
+            <div class="col">
+                <img src="asssets/images/logoscp.png" alt="logo" class="logo-piedepagina">
+                <p>Planificación de rutas - Itinerarios a medida - Experiencias inolvidables.
+                    asesoría integral para planificar tus viajes desde Venezuela
+                </p>
+            </div>
+            <div class="col">
+                <h2>Explorar</h2>
+                <ul>
+                    <li><a href="destinos.html" target="_self"><i class="fa-solid fa-fire"></i>descubrir destinos</a></li>
+                    <li><a href="planificador.html" target="_self"><i class="fa-solid fa-fire"></i>diseña tu itinerario</a></li>
+                    <li><a href="rutas.html" target="_self"><i class="fa-solid fa-fire"></i>rutas y planes</a></li>
+                    <li><a href="asistencia.html" target="_self"><i class="fa-solid fa-fire"></i>asistencia en viaje</a></li>
+                    <li><a href="experiencias.html" target="_self"><i class="fa-solid fa-fire"></i>experiencias locales</a></li>
+                    <li><a href="guias.html" target="_self"><i class="fa-solid fa-fire"></i>guías y consejos</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h2>Soporte</h2>
+                <ul>
+                    <li><a href="terminios.html"><i class="fa-solid fa-fire"></i>términos y condiciones</a></li>
+                    <li><a href="politica-privacidad.html"><i class="fa-solid fa-fire"></i>política de privacidad</a></li>
+                </ul>
+            </div>
+        </section>
+    </footer>
+</body>
+</html>
